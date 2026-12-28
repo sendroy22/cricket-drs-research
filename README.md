@@ -2,7 +2,7 @@
 ## Cricket DRS Decision-Risk Intelligence System
 
 A full-stack cricket intelligence platform that combines **historical DRS prior statistics** with the finalized **LR-E5I Logistic Regression decision-risk model** to estimate the probability of on-field umpire decisions being overturned in Test match cricket.
-
+(Note: The source code and datasets have not been included in this repository because this research project has not yet been published. They are currently withheld to protect the research work prior to publication.)
 ---
 
 ## Architecture Overview
